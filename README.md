@@ -1308,6 +1308,8 @@
 
 
 
+    - [ViralForge](https://github.com/fendouai/ViralForge) : Local video structure analysis and editable project exports via CLI/MCP for coding agents; generation adapters are incomplete.
+
   - ### Adversarial Attack Field
     #### 对抗攻击领域
 
