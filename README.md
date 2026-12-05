@@ -1247,6 +1247,8 @@
 
 
 
+    - [Whiteboard AI Tutor](https://github.com/molly554/whiteboard-ai-tutor) : A structured drawing protocol, recorded whiteboard explanations and maintainer-run model comparisons; new lessons require API keys.
+
   - ### Music Field
     #### 音乐领域
 
