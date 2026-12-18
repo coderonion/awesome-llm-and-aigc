@@ -749,6 +749,7 @@
     - #### Application Development Platform
       ##### 应用程序开发平台
 
+        - [ai-panel](https://github.com/ai-dashboad/ai-panel) <img src="https://img.shields.io/github/stars/ai-dashboad/ai-panel?style=social"/> : MIT-licensed, self-hosted AI API gateway and token relay (Go + React) with OpenAI- and Anthropic-compatible APIs, upstream key-pool failover, rate limits, and prepaid usage billing.
         - [LangChain](https://github.com/langchain-ai/langchain) <img src="https://img.shields.io/github/stars/hwchase17/langchain?style=social"/> :  🦜️🔗 LangChain. ⚡ Building applications with LLMs through composability ⚡ [python.langchain.com](https://python.langchain.com/docs/get_started/introduction.html)
 
         - [Dify](https://github.com/langgenius/dify) <img src="https://img.shields.io/github/stars/langgenius/dify?style=social"/> : Dify is an open-source LLM app development platform. Dify's intuitive interface combines AI workflow, RAG pipeline, agent capabilities, model management, observability features and more, letting you quickly go from prototype to production. [dify.ai](https://dify.ai/)
