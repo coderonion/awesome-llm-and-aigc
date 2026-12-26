@@ -1294,7 +1294,9 @@
   - ### Tool Learning
     #### 工具学习
 
-    - [ToolBench](https://github.com/OpenBMB/ToolBench) <img src="https://img.shields.io/github/stars/OpenBMB/ToolBench?style=social"/> : An open platform for training, serving, and evaluating large language model for tool learning. [openbmb.github.io/ToolBench/](https://openbmb.github.io/ToolBench/).      - [NeuLume OCR](https://ocr.neulume.ai/) : 视频硬字幕 OCR（导出 SRT/WebVTT、按时间戳搜索）与批量图片/截图 OCR（单次最多 1,000 个文件导出 JSONL/XLSX），提供 Batch OCR API v1、本地 stdio MCP（`uvx neulume-ocr-mcp`，11 个工具）和 7 个 Agent Skills。[GitHub](https://github.com/neulume/neulume-ocr-mcp)。$4.99 一次购买即可识别 21,600 张图片或提取约 30 小时视频文字（1fps），长期有效、无需订阅、支持免注册免费试用。 "ToolLLM: Facilitating Large Language Models to Master 16000+ Real-world APIs". (**[arXiv 2023](https://arxiv.org/abs/2307.16789)**).
+    - [ToolBench](https://github.com/OpenBMB/ToolBench) <img src="https://img.shields.io/github/stars/OpenBMB/ToolBench?style=social"/> : An open platform for training, serving, and evaluating large language model for tool learning. [openbmb.github.io/ToolBench/](https://openbmb.github.io/ToolBench/)."ToolLLM: Facilitating Large Language Models to Master 16000+ Real-world APIs". (**[arXiv 2023](https://arxiv.org/abs/2307.16789)**).
+   
+    -     - [NeuLume OCR](https://ocr.neulume.ai/) : 视频硬字幕 OCR（导出 SRT/WebVTT、按时间戳搜索）与批量图片/截图 OCR（单次最多 1,000 个文件导出 JSONL/XLSX），提供 Batch OCR API v1、本地 stdio MCP
 
 
 
