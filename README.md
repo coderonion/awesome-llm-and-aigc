@@ -306,6 +306,8 @@
       - ##### Large Vision Language Model
         ###### 视觉语言大模型（LVLM）
 
+        - [Ψ-0.6](https://github.com/neuroailab/psi-0.6) <img src="https://img.shields.io/github/stars/neuroailab/psi-0.6?style=social"/> : "Ψ-0.6: Adaptive Streams of Thought in a Unified Vision-Language World Model". (**[arXiv 2026](https://arxiv.org/abs/2610.32177)**).
+
         - [Qwen2.5-VL](https://github.com/QwenLM/Qwen2.5-VL) <img src="https://img.shields.io/github/stars/QwenLM/Qwen2-VL?style=social"/> : Qwen2-VL is the multimodal large language model series developed by Qwen team, Alibaba Cloud. "Qwen2.5-VL Technical Report". (**[arXiv 2025](https://arxiv.org/abs/2502.13923)**). [2025-01-26，Qwen2.5 VL! Qwen2.5 VL! Qwen2.5 VL!](https://qwenlm.github.io/blog/qwen2.5-vl/). "Qwen2-VL: Enhancing Vision-Language Model's Perception of the World at Any Resolution". (**[arXiv 2024](https://arxiv.org/abs/2409.12191)**). "Qwen-VL: A Versatile Vision-Language Model for Understanding, Localization, Text Reading, and Beyond". (**[arXiv 2023](https://arxiv.org/abs/2308.12966)**).
 
         - [Kimi-VL](https://github.com/MoonshotAI/Kimi-VL) <img src="https://img.shields.io/github/stars/MoonshotAI/Kimi-VL?style=social"/> : Kimi-VL: Mixture-of-Experts Vision-Language Model for Multimodal Reasoning, Long-Context Understanding, and Strong Agent Capabilities. "Kimi-VL Technical Report". (**[arXiv 2025](https://arxiv.org/abs/2504.07491)**).
